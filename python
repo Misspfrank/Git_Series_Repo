@@ -3,3 +3,7 @@
 #This is my sample code.
 
 print("I Love Git for Python")
+
+#This is a change to my code
+
+print("Git is awesome!")
